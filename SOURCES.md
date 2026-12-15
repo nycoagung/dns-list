@@ -89,7 +89,7 @@ Social networks, chat and forums: Facebook, Instagram, TikTok, X (Twitter), Snap
 
 | Source | Licence |
 |---|---|
-| [Hand-made social-media domains](https://github.com/nycoagung/dns-list) (86 domains listed in sources.json) | GPL-3.0 |
+| [Hand-made social-media domains](https://github.com/nycoagung/dns-list) (119 domains listed in sources.json) | GPL-3.0 |
 | [anudeepND Facebook](https://github.com/anudeepND/blacklist) ([list](https://raw.githubusercontent.com/anudeepND/blacklist/master/facebook.txt)) | MIT |
 | [The Block List Project: TikTok](https://github.com/blocklistproject/Lists) ([list](https://blocklistproject.github.io/Lists/tiktok.txt)) | MIT |
 | [The Block List Project: Facebook](https://github.com/blocklistproject/Lists) ([list](https://blocklistproject.github.io/Lists/facebook.txt)) | MIT |
