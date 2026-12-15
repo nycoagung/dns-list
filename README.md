@@ -16,6 +16,7 @@ them every Saturday, and within minutes of a change to the sources.
 | child-protection | Sites unsuitable for children: a mixed list (adult content, scams, drugs and more) | `child-protection.txt` |
 | social-media | Social networks, chat and forums: Facebook, Instagram, TikTok, X (Twitter), Snapchat, WeChat, Discord, Reddit, Pinterest and more | `social-media.txt` |
 | video | YouTube, Twitch and other video streaming, plus drama, anime and K-pop sites | `video.txt` |
+| video-sites | Whole video sites and streaming services, with every subdomain: YouTube, Twitch, Netflix, Disney+, Prime Video, Stan, Binge and more | `video-sites.txt` |
 | gaming | Online games, game stores and launchers, and DNS and VPN services that get around blocking | `gaming.txt` |
 | dating | Dating services | `dating.txt` |
 | drugs | Drugs | `drugs.txt` |
@@ -45,6 +46,7 @@ https://raw.githubusercontent.com/nycoagung/dns-list/lists/gambling-2.txt
 https://raw.githubusercontent.com/nycoagung/dns-list/lists/child-protection.txt
 https://raw.githubusercontent.com/nycoagung/dns-list/lists/social-media.txt
 https://raw.githubusercontent.com/nycoagung/dns-list/lists/video.txt
+https://raw.githubusercontent.com/nycoagung/dns-list/lists/video-sites.txt
 https://raw.githubusercontent.com/nycoagung/dns-list/lists/gaming.txt
 https://raw.githubusercontent.com/nycoagung/dns-list/lists/dating.txt
 https://raw.githubusercontent.com/nycoagung/dns-list/lists/drugs.txt
@@ -86,11 +88,15 @@ Locally, the same is `--accept-shrink malware,porn`.
 ## Hand-made domains
 
 Domains the public sources miss are listed by hand in `sources.json`, in a source with a
-`domains` list instead of a `url`: gaming, social-media and video have one each. Add a
-domain to the list and commit it to `master`: the change starts a build, and the domain is
-in that category's list within minutes. Each entry is one name, written as a list line
-would be: `example.com` blocks only that name, and `||example.com^` blocks it and every
-subdomain. The tests refuse anything Pi-hole would not accept, so a typo cannot slip in.
+`domains` list instead of a `url`: gaming, social-media and video have one each, and
+video-sites is hand-made only. Add a domain to the list and commit it to `master`: the
+change starts a build, and the domain is in that category's list within minutes. Each entry
+is one name, written as a list line would be: `example.com` blocks only that name, and
+`||example.com^` blocks it and every subdomain. The tests refuse anything Pi-hole would not
+accept, so a typo cannot slip in.
+
+The video-sites domains leave out names that carry more than streaming, such as `roku.com`,
+`disney.com`, `sbs.com.au` and `plex.tv`.
 
 The gaming domains leave out `nintendo.*` on purpose: it collides with the
 `accounts.nintendo.com` allow rules that Nintendo consoles need. A list cannot hold

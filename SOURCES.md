@@ -104,6 +104,14 @@ YouTube, Twitch and other video streaming, plus drama, anime and K-pop sites.
 | [The Block List Project: YouTube](https://github.com/blocklistproject/Lists) ([list](https://blocklistproject.github.io/Lists/youtube.txt)) | Unlicense |
 | [Hand-made video domains](https://github.com/nycoagung/dns-list) (22 domains listed in sources.json) | GPL-3.0 |
 
+## video-sites
+
+Video sites and streaming services blocked whole, with every subdomain: YouTube, Twitch, Netflix, Disney+, Prime Video, Stan, Binge and more.
+
+| Source | Licence |
+|---|---|
+| [Hand-made video sites](https://github.com/nycoagung/dns-list) (173 domains listed in sources.json) | GPL-3.0 |
+
 ## gaming
 
 Online games, game stores and launchers, and DNS and VPN services that get around blocking.
